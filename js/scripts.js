@@ -65,6 +65,11 @@
       });
     });
   
+    // Pause a carousel's video when the carousel moves to another slide
+    $(".portfolio-carousel").on("slide.bs.carousel", function() {
+      $(this).find("video").each(function() { this.pause(); });
+    });
+
     // Pause any portfolio popup video when its popup is closed
     $(".portfolio-modal").on("hide.bs.modal", function() {
       $(this).find("video").each(function() { this.pause(); });

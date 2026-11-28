@@ -41,22 +41,16 @@
     color: #2c3e50;
 }
 
-/* Video + screenshot carousel side by side (stacks on small screens) */
-.portfolio-media-row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 1.5rem;
-}
-.portfolio-media-row .portfolio-carousel.portfolio-carousel--iphone {
-    margin: 0;
-    flex: 0 1 300px;
-}
-.portfolio-video {
+/* Video as the first slide of a carousel */
+.portfolio-carousel video {
     display: block;
     width: 100%;
-    max-width: 300px;
-    aspect-ratio: 600 / 1304;
+    aspect-ratio: 640 / 1391;
+    object-fit: contain;
     background: #000;
+}
+/* Keep the arrows off the video's own control bar (play, scrub, fullscreen) */
+.portfolio-carousel--has-video .carousel-control-prev,
+.portfolio-carousel--has-video .carousel-control-next {
+    bottom: 4rem;
 }
