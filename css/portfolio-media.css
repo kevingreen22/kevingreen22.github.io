@@ -1,0 +1,62 @@
+/* Screenshot carousel inside portfolio modals */
+.portfolio-carousel img {
+    width: 100%;
+    aspect-ratio: 1600 / 736;
+    object-fit: contain;
+}
+.portfolio-carousel .carousel-indicators {
+    position: static;
+    margin: 1rem 0 0;
+}
+.portfolio-carousel .carousel-indicators li {
+    background-color: #2c3e50;
+}
+.portfolio-carousel .carousel-control-prev-icon,
+.portfolio-carousel .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.45);
+    background-size: 50%;
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+/* iPad screenshots (landscape) */
+.portfolio-carousel.portfolio-carousel--ipad img {
+    aspect-ratio: 1600 / 1115;
+}
+/* iPhone screenshots (portrait): keep the carousel phone-sized and centered */
+.portfolio-carousel.portfolio-carousel--iphone {
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.portfolio-carousel.portfolio-carousel--iphone img {
+    aspect-ratio: 640 / 1391;
+}
+.portfolio-device-label {
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #2c3e50;
+}
+
+/* Video + screenshot carousel side by side (stacks on small screens) */
+.portfolio-media-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+.portfolio-media-row .portfolio-carousel.portfolio-carousel--iphone {
+    margin: 0;
+    flex: 0 1 300px;
+}
+.portfolio-video {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 600 / 1304;
+    background: #000;
+}
